@@ -162,17 +162,16 @@ DIST_DEPS = {
         ],
     },
     "com_google_absl": {
-        "archive": "20211102.0.tar.gz",
-        "sha256": "dcf71b9cba8dc0ca9940c4b316a0c796be8fab42b070bb6b7cab62b48f0e66c4",
+        "archive": "20220623.2-riscv64.tar.gz",
+        "sha256": "76640a559a61fe97627b5c6df70ce68ef168defb9da397f6002ef5917ca9dcd2",
         "urls": [
-            "https://mirror.bazel.build/github.com/abseil/abseil-cpp/archive/refs/tags/20211102.0.tar.gz",
-            "https://github.com/abseil/abseil-cpp/archive/refs/tags/20211102.0.tar.gz",
+            "https://github.com/infiWang/abseil-cpp/archive/refs/tags/20220623.2-riscv64.tar.gz",
         ],
         "used_in": [
             "additional_distfiles",
             "test_WORKSPACE_files",
         ],
-        "strip_prefix": "abseil-cpp-20211102.0",
+        "strip_prefix": "abseil-cpp-20220623.2-riscv64",
     },
     "zstd-jni": {
         "archive": "v1.5.0-4.zip",
