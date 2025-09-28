@@ -194,11 +194,11 @@ DIST_DEPS = {
     #
     ###################################################
     "bazel_skylib": {
-        "archive": "bazel-skylib-1.0.3.tar.gz",
-        "sha256": "1c531376ac7e5a180e0237938a2536de0c54d93f5c278634818e0efc952dd56c",
+        "archive": "bazel-skylib-1.7.1.tar.gz",
+        "sha256": "bc283cdfcd526a52c3201279cda4bc298652efa898b10b4db0837dc51652756f",
         "urls": [
-            "https://mirror.bazel.build/github.com/bazelbuild/bazel-skylib/releases/download/1.0.3/bazel-skylib-1.0.3.tar.gz",
-            "https://github.com/bazelbuild/bazel-skylib/releases/download/1.0.3/bazel-skylib-1.0.3.tar.gz",
+            "https://mirror.bazel.build/github.com/bazelbuild/bazel-skylib/releases/download/1.7.1/bazel-skylib-1.7.1.tar.gz",
+            "https://github.com/bazelbuild/bazel-skylib/archive/refs/tags/1.7.1.tar.gz",
         ],
         "used_in": [
             "additional_distfiles",
@@ -206,16 +206,16 @@ DIST_DEPS = {
         ],
     },
     "io_bazel_skydoc": {
-        "archive": "1ef781ced3b1443dca3ed05dec1989eca1a4e1cd.tar.gz",
-        "sha256": "5a725b777976b77aa122b707d1b6f0f39b6020f66cd427bb111a585599c857b1",
+        "archive": "0.6.2.tar.gz",
+        "sha256": "0d90ec2d1fe51e242faea01e31e7584e4db53e92d533817f85254b6ac827df5b",
         "urls": [
-            "https://mirror.bazel.build/github.com/bazelbuild/stardoc/archive/1ef781ced3b1443dca3ed05dec1989eca1a4e1cd.tar.gz",
-            "https://github.com/bazelbuild/stardoc/archive/1ef781ced3b1443dca3ed05dec1989eca1a4e1cd.tar.gz",
+            "https://mirror.bazel.build/github.com/bazelbuild/stardoc/archive/refs/tags/0.6.2.tar.gz",
+            "https://github.com/bazelbuild/stardoc/archive/refs/tags/0.6.2.tar.gz",
         ],
         "used_in": [
             "additional_distfiles",
         ],
-        "strip_prefix": "stardoc-1ef781ced3b1443dca3ed05dec1989eca1a4e1cd",
+        "strip_prefix": "stardoc-0.6.2",
     },
     "rules_pkg": {
         "archive": "rules_pkg-0.4.0.tar.gz",
