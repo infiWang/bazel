@@ -15,6 +15,7 @@
 #define BAZEL_SRC_MAIN_CPP_BLAZE_H_
 
 #include <string>
+#include <cstdint>
 
 #include "src/main/cpp/option_processor.h"
 #include "src/main/cpp/workspace_layout.h"
